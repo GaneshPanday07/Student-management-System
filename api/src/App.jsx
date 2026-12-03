@@ -1,8 +1,12 @@
+import Header from './components/Header'
+import Footer from './components/Footer'
 const App = () => {
   return (
-    <h1>
-      App file
-    </h1>
-  )
+    <>
+      <Header />
+      <h2>Welcome to Dashboard</h2>
+      <Footer />
+    </>
+  );
 }
 export default App
