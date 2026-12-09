@@ -1,12 +1,16 @@
 import Header from './components/Header'
 import Footer from './components/Footer'
 import AddStudent from './Students-pages/AddStudent'
-import { BrowerRouter, Router} from "react"
+import { BrowserRouter, Routes, Route} from "react-router-dom"
 const App = () => {
   return (
     <>
       <Header />
-      <h2>Welcome to Dashboard</h2>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<AddStudent />}></Route>
+        </Routes>
+      </BrowserRouter>
       <Footer />
     </>
   );
