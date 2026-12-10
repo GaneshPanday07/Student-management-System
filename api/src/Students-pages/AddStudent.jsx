@@ -1,11 +1,15 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-import { Container, Row, Col, Form, } from "react-bootstrap";
+import { Container, Row, Col, Form, Button, } from "react-bootstrap";
 const AddStudent = () => {
+
+  const addStudent = () => {
+    alert("ok")
+  }
   return (
     <>
       <Container className="mt-4">
         <Row className="jutify-content-center">
-          <h1>Add Student</h1>
+          <h1 className="text-center">Add Student</h1>
           <Col md={6}>
             <Form>
               <Form.Group className="mb-3">
@@ -29,8 +33,13 @@ const AddStudent = () => {
                   <option>Select Course</option>
                   <option>BCA</option>
                   <option>MCA</option>
+                  <option>B.Tech</option>
+                  <option>M.Tech</option>
+                  <option>BBA</option>
+                  <option>MBA</option>
                 </Form.Select>
               </Form.Group>
+              <Button type="submit" onClick={addStudent} > Add Student</Button>
             </Form>
           </Col>
         </Row>

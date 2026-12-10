@@ -5,13 +5,13 @@ import { BrowserRouter, Routes, Route} from "react-router-dom"
 const App = () => {
   return (
     <>
-      <Header />
+      
       <BrowserRouter>
         <Routes>
           <Route path='/' element={<AddStudent />}></Route>
         </Routes>
       </BrowserRouter>
-      <Footer />
+     
     </>
   );
 }
