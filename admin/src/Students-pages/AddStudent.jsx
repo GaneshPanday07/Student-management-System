@@ -1,0 +1,92 @@
+import "bootstrap/dist/css/bootstrap.min.css";
+import { useState } from 'react'
+import { Container, Row, Col, Form, Button, } from "react-bootstrap";
+const AddStudent = () => {
+  const [student, setStudent] = useState({
+    name: "",
+    email: "",
+    mobile: "",
+    course: "",
+  })
+
+  const handleChange = (e) => {
+    setStudent({
+      ...student,
+      [e.target.name]: e.target.value,
+    });
+  };
+  
+  const addStudent = () => {
+    alert("ok")
+  }
+  return (
+    <>
+      <Container className="mt-4">
+        <Row className="justify-content-center">
+          <h1 className="text-center mb-4">Add Student</h1>
+          <Col md={6}>
+            <Form onSubmit={addStudent}>
+              <Form.Group className="mb-3">
+                <Form.Label>Student Name</Form.Label>
+                <Form.Control
+                  type="text"
+                  name="name"
+                  value={student.name}
+                  required
+                  placeholder="Enter student name"
+                  onChane={handleChange}
+                />
+              </Form.Group>
+
+              <Form.Group className="mb-3">
+                <Form.Label>Email</Form.Label>
+                <Form.Control
+                  type="email"
+                  name="email"
+                  value={student.email}
+                  required
+                  placeholder="Enter email"
+                  onChane={handleChange}
+                />
+              </Form.Group>
+
+              <Form.Group className="mb-3">
+                <Form.Label>Mobile Number</Form.Label>
+                <Form.Control
+                  type="tel"
+                  name="mobile"
+                  value={student.mobile}
+                  required
+                  placeholder="Enter mobile number"
+                  onChane={handleChange}
+                />
+              </Form.Group>
+
+              <Form.Group className="mb-3">
+                <Form.Label>Course</Form.Label>
+                <Form.Select
+                  name="course"
+                  value={student.course}
+                  required
+                  onChane={handleChange}
+                >
+                  <option>Select Course</option>
+                  <option>BCA</option>
+                  <option>MCA</option>
+                  <option>B.Tech</option>
+                  <option>M.Tech</option>
+                  <option>BBA</option>
+                  <option>MBA</option>
+                </Form.Select>
+              </Form.Group>
+              <Button type="submit" varient="primary">
+                Add Student
+              </Button>
+            </Form>
+          </Col>
+        </Row>
+      </Container>
+    </>
+  );
+};
+export default AddStudent;
