@@ -15,8 +15,8 @@ const AddStudent = () => {
       [e.target.name]: e.target.value,
     });
   };
-  
-  const addStudent = () => {
+
+  const addStudent = (e) => {
     alert("ok")
   }
   return (
@@ -34,7 +34,7 @@ const AddStudent = () => {
                   value={student.name}
                   required
                   placeholder="Enter student name"
-                  onChane={handleChange}
+                  onChange={handleChange}
                 />
               </Form.Group>
 
@@ -46,7 +46,7 @@ const AddStudent = () => {
                   value={student.email}
                   required
                   placeholder="Enter email"
-                  onChane={handleChange}
+                  onChange={handleChange}
                 />
               </Form.Group>
 
@@ -58,7 +58,7 @@ const AddStudent = () => {
                   value={student.mobile}
                   required
                   placeholder="Enter mobile number"
-                  onChane={handleChange}
+                  onChange={handleChange}
                 />
               </Form.Group>
 
@@ -68,7 +68,7 @@ const AddStudent = () => {
                   name="course"
                   value={student.course}
                   required
-                  onChane={handleChange}
+                  onChange={handleChange}
                 >
                   <option>Select Course</option>
                   <option>BCA</option>
@@ -79,7 +79,7 @@ const AddStudent = () => {
                   <option>MBA</option>
                 </Form.Select>
               </Form.Group>
-              <Button type="submit" varient="primary">
+              <Button type="submit" variant="primary">
                 Add Student
               </Button>
             </Form>
