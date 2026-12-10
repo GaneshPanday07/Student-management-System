@@ -17,14 +17,24 @@ const AddStudent = () => {
   };
 
   const addStudent = (e) => {
-    alert("ok")
-  }
+    e.preventDefault();
+
+    console.log(student);
+    alert("Student Added Successfully!");
+
+    setStudent({
+      name: "",
+      email: "",
+      mobile: "",
+      course: "",
+    });
+  };
   return (
     <>
       <Container className="mt-4">
         <Row className="justify-content-center">
-          <h1 className="text-center mb-4">Add Student</h1>
           <Col md={6}>
+            <h1 className="text-center mb-4">Add Student</h1>
             <Form onSubmit={addStudent}>
               <Form.Group className="mb-3">
                 <Form.Label>Student Name</Form.Label>
@@ -70,7 +80,7 @@ const AddStudent = () => {
                   required
                   onChange={handleChange}
                 >
-                  <option>Select Course</option>
+                  <option value="">Select Course</option>
                   <option>BCA</option>
                   <option>MCA</option>
                   <option>B.Tech</option>
@@ -79,6 +89,10 @@ const AddStudent = () => {
                   <option>MBA</option>
                 </Form.Select>
               </Form.Group>
+
+              <col>
+              
+              </col>
               <Button type="submit" variant="primary">
                 Add Student
               </Button>
