@@ -7,7 +7,9 @@ const AddStudent = () => {
     email: "",
     mobile: "",
     course: "",
-  })
+    dateofbirth: "",
+    gender: "",
+  });
 
   const handleChange = (e) => {
     setStudent({
@@ -27,8 +29,21 @@ const AddStudent = () => {
       email: "",
       mobile: "",
       course: "",
+      dateofbirth: "",
+      gender: "",
     });
   };
+
+  const resetForm = () => {
+    setStudent({
+      name: "",
+      email: "",
+      mobile: "",
+      course: "",
+      dateofbirth: "",
+      gender: "",
+    });
+  }
   return (
     <>
       <Container className="mt-4">
@@ -90,11 +105,41 @@ const AddStudent = () => {
                 </Form.Select>
               </Form.Group>
 
-              <col>
-              
-              </col>
+              <Form.Group>
+                <Form.Label>Date of birth</Form.Label>
+                <Form.Control
+                  type="date"
+                  required
+                  name="dateofbirth"
+                  value={student.dateofbirth}
+                  onChange={handleChange}
+                ></Form.Control>
+              </Form.Group>
+
+              <Form.Group className="mb-3">
+                <Form.Label>Gender</Form.Label>
+                <Form.Select
+                  name="gender"
+                  value={student.gender}
+                  required
+                  onChange={handleChange}
+                >
+                  <option value="">Select Gender</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Other</option>
+                </Form.Select>
+              </Form.Group>
               <Button type="submit" variant="primary">
                 Add Student
+              </Button>
+              <Button
+                type="button"
+                variant="secondary"
+                className="ms-2"
+                onClick={resetForm}
+              >
+                Reset
               </Button>
             </Form>
           </Col>
