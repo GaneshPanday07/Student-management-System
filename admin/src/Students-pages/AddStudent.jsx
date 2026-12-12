@@ -21,7 +21,7 @@ const AddStudent = () => {
   const addStudent = (e) => {
     e.preventDefault();
 
-    console.log(student);
+   
     alert("Student Added Successfully!");
 
     setStudent({
