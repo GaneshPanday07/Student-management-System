@@ -1,7 +1,9 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import { useState } from 'react'
+import { useNavigate } from "react-router-dom"
 import { Container, Row, Col, Form, Button, } from "react-bootstrap";
 const AddStudent = () => {
+  let navigate = useNavigate();
   const [student, setStudent] = useState({
     name: "",
     email: "",
@@ -140,6 +142,14 @@ const AddStudent = () => {
                 onClick={resetForm}
               >
                 Reset
+              </Button>
+              <Button
+                type="button"
+                variant="primary"
+                className="ms-2"
+                onClick={() => navigate('/studentList')}
+              >
+                Student List...
               </Button>
             </Form>
           </Col>
