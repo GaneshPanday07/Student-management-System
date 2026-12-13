@@ -10,8 +10,10 @@ const App = () => {
       
       <BrowserRouter>
         <Routes>
+          <Header />
           <Route path='/' element={<AddStudent />}></Route>
           <Route path='/studentList' element={<StudentList />} />
+          <Footer />
         </Routes>
       </BrowserRouter>
      
