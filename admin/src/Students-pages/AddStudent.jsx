@@ -39,6 +39,8 @@ const AddStudent = () => {
     alert("Student Added Successfully!");
 
     resetForm();
+    navigate('/studentList')
+
   };
 
   const resetForm = () => {
@@ -56,6 +58,16 @@ const AddStudent = () => {
       <Container className="mt-4">
         <Row className="justify-content-center">
           <Col md={6}>
+            <div className="d-flex justify-content-end">
+              <Button
+                type="button"
+                variant="success"
+                className="ms-2"
+                onClick={() => navigate("/studentList")}
+              >
+                Students List...
+              </Button>
+            </div>
             <h1 className="text-center mb-4 ">Add Student</h1>
             <Form onSubmit={addStudent}>
               <Form.Group className="mb-3">
@@ -137,7 +149,7 @@ const AddStudent = () => {
                   <option>Other</option>
                 </Form.Select>
               </Form.Group>
-              <Button type="submit" variant="primary">
+              <Button type="submit" variant="success">
                 Add Student
               </Button>
               <Button
@@ -147,14 +159,6 @@ const AddStudent = () => {
                 onClick={resetForm}
               >
                 Reset
-              </Button>
-              <Button
-                type="button"
-                variant="primary"
-                className="ms-2"
-                onClick={() => navigate("/studentList")}
-              >
-                Student List...
               </Button>
             </Form>
           </Col>

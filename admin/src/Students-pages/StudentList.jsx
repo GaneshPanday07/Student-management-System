@@ -24,7 +24,7 @@ const StudentList = () => {
       <>
         <Container className="mt-4">
           <div className="d-flex justify-content-end mb-3">
-            <Button onClick={() => navigate("/")}>+Add Student</Button>
+            <Button onClick={() => navigate("/")} variant="success">+Add Student</Button>
           </div>
           <h1 className="text-center mb-4 text-danger">Student List</h1>
           <Table>
