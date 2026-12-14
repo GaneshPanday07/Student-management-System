@@ -1,7 +1,7 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-import { useState } from 'react'
-import { useNavigate } from "react-router-dom"
-import { Container, Row, Col, Form, Button, } from "react-bootstrap";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { Container, Row, Col, Form, Button } from "react-bootstrap";
 const AddStudent = () => {
   let navigate = useNavigate();
   const [student, setStudent] = useState({
@@ -23,17 +23,22 @@ const AddStudent = () => {
   const addStudent = (e) => {
     e.preventDefault();
 
-   
+    const existingStudents = JSON.parse(
+      localStorage.getItem("students") || "[]",
+    );
+
+    const newStudent = {
+      ...student,
+      id: Date.now(),
+    };
+
+    existingStudents.push(newStudent);
+
+    localStorage.setItem("students", JSON.stringify(existingStudents));
+
     alert("Student Added Successfully!");
 
-    setStudent({
-      name: "",
-      email: "",
-      mobile: "",
-      course: "",
-      dateofbirth: "",
-      gender: "",
-    });
+    resetForm();
   };
 
   const resetForm = () => {
@@ -45,7 +50,7 @@ const AddStudent = () => {
       dateofbirth: "",
       gender: "",
     });
-  }
+  };
   return (
     <>
       <Container className="mt-4">
@@ -147,7 +152,7 @@ const AddStudent = () => {
                 type="button"
                 variant="primary"
                 className="ms-2"
-                onClick={() => navigate('/studentList')}
+                onClick={() => navigate("/studentList")}
               >
                 Student List...
               </Button>
