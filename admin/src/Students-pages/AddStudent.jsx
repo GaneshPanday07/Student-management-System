@@ -51,7 +51,7 @@ const AddStudent = () => {
       <Container className="mt-4">
         <Row className="justify-content-center">
           <Col md={6}>
-            <h1 className="text-center mb-4">Add Student</h1>
+            <h1 className="text-center mb-4 ">Add Student</h1>
             <Form onSubmit={addStudent}>
               <Form.Group className="mb-3">
                 <Form.Label>Student Name</Form.Label>
