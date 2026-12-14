@@ -1,6 +1,6 @@
 const Footer = () => {
     return(
-        <div>
+        <div className="mt-4">
             <h3> @ 2026 Student management system...</h3>
         </div>
     )
