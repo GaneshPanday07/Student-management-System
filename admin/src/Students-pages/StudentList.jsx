@@ -24,7 +24,9 @@ const StudentList = () => {
       <>
         <Container className="mt-4">
           <div className="d-flex justify-content-end mb-3">
-            <Button onClick={() => navigate("/")} variant="success">+Add Student</Button>
+            <Button onClick={() => navigate("/")} variant="success">
+              +Add Student
+            </Button>
           </div>
           <h1 className="text-center mb-4 text-danger">Student List</h1>
           <Table>
@@ -41,7 +43,7 @@ const StudentList = () => {
             </thead>
             <tbody>
               {students.map((student) => (
-                <tr>
+                <tr key={student.id}>
                   <td>{student.name}</td>
                   <td>{student.email}</td>
                   <td>{student.mobile}</td>
@@ -49,7 +51,12 @@ const StudentList = () => {
                   <td>{student.dateofbirth}</td>
                   <td>{student.gender}</td>
                   <td>
-                    <Button variant="warning" size="sm">
+                    <Button
+                      variant="warning"
+                      size="sm"
+                      className="me-2"
+                      onClick={() => navigate(`/editStudent/${student.id}`)}
+                    >
                       Edit
                     </Button>
                     <Button
