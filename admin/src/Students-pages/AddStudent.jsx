@@ -2,6 +2,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Container, Row, Col, Form, Button } from "react-bootstrap";
+
 const AddStudent = () => {
   let navigate = useNavigate();
   const [student, setStudent] = useState({
@@ -39,8 +40,7 @@ const AddStudent = () => {
     alert("Student Added Successfully!");
 
     resetForm();
-    navigate('/studentList')
-
+    navigate("/studentList");
   };
 
   const resetForm = () => {
