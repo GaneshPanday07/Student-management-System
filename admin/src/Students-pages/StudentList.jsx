@@ -55,7 +55,7 @@ const StudentList = () => {
                       variant="warning"
                       size="sm"
                       className="me-2"
-                      onClick={() => navigate(`/editStudent/${student.id}`)}
+                      onClick={() => navigate(`/edit/student/${student.id}`)}
                     >
                       Edit
                     </Button>

@@ -40,7 +40,7 @@ const AddStudent = () => {
     alert("Student Added Successfully!");
 
     resetForm();
-    navigate("/studentList");
+    navigate("/students");
   };
 
   const resetForm = () => {

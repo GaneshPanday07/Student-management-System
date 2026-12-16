@@ -29,7 +29,7 @@ const EditStudent = () => {
       setStudent(selectedStudent);
     } else {
       alert("Student not found!");
-      navigate("/studentList");
+      navigate("/students");
     }
   }, [id, navigate]);
 
@@ -55,7 +55,7 @@ const EditStudent = () => {
 
     alert("Student Updated Successfully!");
 
-    navigate("/studentList");
+    navigate("/students");
   };
 
   return (
@@ -163,7 +163,7 @@ const EditStudent = () => {
                 type="button"
                 variant="secondary"
                 className="ms-2"
-                onClick={() => navigate("/studentList")}
+                onClick={() => navigate("/students")}
               >
                 Cancel
               </Button>
