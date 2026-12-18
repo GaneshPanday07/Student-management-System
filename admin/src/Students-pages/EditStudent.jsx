@@ -60,8 +60,8 @@ const EditStudent = () => {
 
   return (
     <>
-      <Container className="mt-4">
-        <Row className="justify-content-center">
+      <Container className=" d-flex align-items-center justify-content-center min-vh-100 ">
+        <Row className=" w-100 justify-content-center">
           <Col md={6}>
             <div className="d-flex justify-content-end">
               <Button
@@ -72,7 +72,7 @@ const EditStudent = () => {
               </Button>
             </div>
 
-            <h1 className="text-center mb-4">Edit Student</h1>
+            <h1 className="text-center text-danger mb-4">Edit Student</h1>
 
             <Form onSubmit={updateStudent}>
               <Form.Group className="mb-3">

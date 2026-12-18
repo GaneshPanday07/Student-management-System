@@ -55,20 +55,20 @@ const AddStudent = () => {
   };
   return (
     <>
-      <Container className="mt-4">
-        <Row className="justify-content-center">
+      <Container className="d-flex align-items-center justify-content-center min-vh-100">
+        <Row className="w-100 justify-content-center">
           <Col md={6}>
             <div className="d-flex justify-content-end">
               <Button
                 type="button"
                 variant="success"
                 className="ms-2"
-                onClick={() => navigate("/studentList")}
+                onClick={() => navigate("/students")}
               >
                 Students List...
               </Button>
             </div>
-            <h1 className="text-center mb-4 ">Add Student</h1>
+            <h1 className="text-center text-danger mb-4 ">Add Student</h1>
             <Form onSubmit={addStudent}>
               <Form.Group className="mb-3">
                 <Form.Label>Student Name</Form.Label>
