@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import AddStudent from './Students-pages/AddStudent'
 import StudentList from './Students-pages/StudentList'
 import EditStudent from './Students-pages/EditStudent';
+import WelcomeStudent from './Students-pages/WelcomeStudent';
 
 const App = () => {
   return (
@@ -15,7 +16,8 @@ const App = () => {
         <Header />
 
         <Routes>
-          <Route path="/" element={<AddStudent />}></Route>
+          <Route path="/" element={<WelcomeStudent />} />
+          <Route path="/add/student" element={<AddStudent />}></Route>
           <Route path="/students" element={<StudentList />} />
           <Route path="/edit/student/:id" element={<EditStudent />} />
         </Routes>
