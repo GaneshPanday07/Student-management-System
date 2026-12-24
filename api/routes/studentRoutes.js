@@ -1,8 +1,8 @@
 const express = require('express')
-const Route = express.Router();
+const route = express.Router();
 const studentController = require('../controllers/studentController')
 
-let route.get('/add/student', (req, res) => {
+route.get('/add/student', (req, res) => {
     studentController.addStudent(req, res)
 })
 
