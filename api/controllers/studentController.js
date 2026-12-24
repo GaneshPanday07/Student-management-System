@@ -8,6 +8,6 @@ const addStudent = () => {
     }
 }
 
-model.export = {
+module.exports = {
   addStudent,
 };
