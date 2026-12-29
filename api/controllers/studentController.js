@@ -1,11 +1,14 @@
 const Student = require('../models/Student')
 
-const addStudent = () => {
-    try{
-        console.log('add')
-    } catch(error) {
-        console.log('err')
-    }
+const addStudent = async() => {
+  try{
+    let student = new Student(req.body)
+    await student.save()
+    cosnole.log(student)
+  } catch(error) {
+    console.log(error)
+
+  }
 }
 
 

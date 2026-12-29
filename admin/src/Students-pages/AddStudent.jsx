@@ -33,7 +33,7 @@ const AddStudent = () => {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:3000/api/students",
+        "http://localhost:3000/add/student",
         student,
       );
 
@@ -48,7 +48,7 @@ const AddStudent = () => {
         gender: "",
       });
 
-      navigate("/studentList");
+      navigate("/students");
     } catch (error) {
       alert(error.response?.data?.message || "Something went wrong!");
     } finally {
@@ -153,7 +153,7 @@ const AddStudent = () => {
               <Button
                 type="button"
                 variant="secondary"
-                onClick={() => navigate("/studentList")}
+                onClick={() => navigate("/students")}
               >
                 Cancel
               </Button>
