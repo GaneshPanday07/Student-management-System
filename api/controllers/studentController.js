@@ -3,13 +3,9 @@ const Student = require("../models/Student");
 const addStudent = async (req, res) => {
   try {
     console.log("Received Data:", req.body);
-
     const student = new Student(req.body);
-
     await student.save();
-
     console.log("Student Saved:", student);
-
     res.status(201).json({
       success: true,
       message: "Student Added Successfully!",
@@ -17,7 +13,6 @@ const addStudent = async (req, res) => {
     });
   } catch (error) {
     console.log("Add Student Error:", error);
-
     res.status(500).json({
       success: false,
       message: error.message,
